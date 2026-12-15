@@ -86,4 +86,4 @@ This License shall be governed by and construed in accordance with the laws of t
 
 ## License Text Copyright
 
-Copyright © 2026 **Zelvior Labs** (`@zelvior`). Verbatim copying and distribution of this license document are permitted for free, but modifications are strictly prohibited.
+Copyright © 2026 **Zelvior Labs** (`@zelvior / @Zelvior-Labs`). Verbatim copying and distribution of this license document are permitted for free, but modifications are strictly prohibited.
