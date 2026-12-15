@@ -1,5 +1,7 @@
 # Zelvior Labs Unified License v1.0 (ZLL-1.0)
 
+[![DOI](https://zenodo.org/badge/github/1498229387.svg)](https://doi.org/10.5281/zenodo.25254395)
+
 The **Zelvior Labs Unified License v1.0 (ZLL-1.0)** is a source-available, royalty-based license designed for creators, developers, and studios who want to share their work freely for personal use while retaining full control and a revenue share over commercial usage.
 
 ---
