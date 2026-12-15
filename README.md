@@ -4,24 +4,25 @@ The **Zelvior Labs Unified License v1.0 (ZLL-1.0)** is a source-available, royal
 
 ---
 
-## Key Terms at a Glance
+## Key Terms Summary
 
-* **Personal Use:** Free for private, non-commercial personal use.
-* **Commercial Use:** Requires prior written authorization from the Original Creator.
-* **Modifications:** Strictly prohibited without prior written authorization from the Original Creator.
-* **Redistribution & Sublicensing:** Prohibited without prior written authorization from the Original Creator.
-* **Commercial Royalty:** Authorized commercial use or commercial redistribution requires paying **25% of total gross revenue** (regardless of operational losses) to the Original Creator.
-* **Attribution:** Mandatory attribution to the Original Creator in all uses.
-* **Third-Party Components:** Retain their own original licenses.
-* **Free to Adopt:** Anyone may apply this license to their own original works for free, provided the license text itself is not modified.
+| Term | Policy |
+| :--- | :--- |
+| **Personal Use** | Free for private, non-commercial personal use. |
+| **Commercial Use** | Prohibited without prior written authorization from the Original Creator. |
+| **Modifications** | Prohibited without prior written authorization from the Original Creator. |
+| **Redistribution & Sublicensing** | Prohibited without prior written authorization from the Original Creator. |
+| **Commercial Royalty** | **25% of total gross revenue** (regardless of operational losses) upon written authorization. |
+| **Attribution** | Mandatory attribution to the Original Creator in all uses. |
+| **Third-Party Components** | Retain their own original licenses. |
+| **License Adoption** | Free for anyone to apply to their own projects, provided the license text is not modified. |
 
 ---
 
 ## How to Apply ZLL-1.0 to Your Project
 
-1. Download or copy the exact text of the license from the `LICENSE` (or `LICENSE.txt`) file in this repository **without editing any words**.
-2. Place that `LICENSE` file in the root directory of your project.
-3. Add the following notice to your project's `README.md` or source file headers:
+1. Copy the exact text from the **Official License Text** section below into a file named `LICENSE` (or `LICENSE.txt`) in the root directory of your project **without editing any words**.
+2. Add the following notice to your project's `README.md` or source file headers:
 
 ```text
 Copyright (c) [Year] [Your Name or Company Name]. All rights reserved.
@@ -76,10 +77,13 @@ This License and the rights granted hereunder will terminate automatically and i
 
 8. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE ORIGINAL CREATOR OR ZELVIOR LABS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+9. GOVERNING LAW AND JURISDICTION
+This License shall be governed by and construed in accordance with the laws of the jurisdiction in which the Original Creator resides or has its principal place of business, without regard to conflict of law principles. Any legal action or proceeding arising under this License shall be brought exclusively in the competent courts of that jurisdiction.
 ```
 
 ---
 
 ## License Text Copyright
 
-Copyright © 2026 **Zelvior Labs**. Verbatim copying and distribution of this license document are permitted for free, but modifications are strictly prohibited.
+Copyright © 2026 **Zelvior Labs** (`@zelvior`). Verbatim copying and distribution of this license document are permitted for free, but modifications are strictly prohibited.
